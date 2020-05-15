@@ -5,4 +5,5 @@ The base light circuit consists of 8 red light bulbs which are turned on and off
 This is the merit of young engineers: Sana Chaudhry, Maral Kenzhebek kyzy, Nursultan Ogonbasov, Adilet Kamilov.
 
 https://www.thingiverse.com/thing:4364559
+
 https://youtu.be/147rRhW5niI
